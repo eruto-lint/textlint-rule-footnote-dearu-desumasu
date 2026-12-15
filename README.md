@@ -48,7 +48,7 @@ To prefer "Dearu" style in footnotes:
 
 ## Recommended Combination
 
-It is highly recommended to use this rule together with [textlint-filter-rule-footnote](https://github.com/erutobusiness/textlint-filter-rule-footnote).
+It is highly recommended to use this rule together with [textlint-filter-rule-footnote](https://github.com/eruto-lint/textlint-filter-rule-footnote).
 
 This combination allows you to:
 1.  Ignore global rules (like main text style) inside footnotes using the filter rule.
@@ -76,7 +76,7 @@ Contributions are welcome!
 
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/erutobusiness/textlint-rule-footnote-dearu-desumasu.git
+    git clone https://github.com/eruto-lint/textlint-rule-footnote-dearu-desumasu.git
     cd textlint-rule-footnote-dearu-desumasu
     ```
 2.  Install dependencies:
